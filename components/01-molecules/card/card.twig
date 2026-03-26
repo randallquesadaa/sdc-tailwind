@@ -1,0 +1,39 @@
+<article class="bg-white rounded-xl border border-secondary-100 overflow-hidden transition-shadow hover:shadow-card-hover" style="box-shadow: var(--shadow-card)">
+
+  {% if image %}
+    <div class="aspect-video overflow-hidden">
+      <img
+        src="{{ image.src }}"
+        alt="{{ image.alt|default('') }}"
+        class="w-full h-full object-cover transition-transform hover:scale-105"
+        loading="lazy"
+      >
+    </div>
+  {% endif %}
+
+  <div class="p-5 flex flex-col gap-3">
+
+    <h3 class="text-lg font-semibold text-secondary-900 leading-snug">
+      {{ title }}
+    </h3>
+
+    {% if description %}
+      <p class="text-secondary-600 text-sm leading-relaxed">
+        {{ description }}
+      </p>
+    {% endif %}
+
+    {% if cta %}
+      <div class="mt-auto pt-2">
+        {% include "test:button" with {
+          label: cta.label,
+          url: cta.url,
+          variant: cta.variant|default('primary'),
+          size: 'md',
+        } only %}
+      </div>
+    {% endif %}
+
+  </div>
+
+</article>

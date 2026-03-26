@@ -1,0 +1,27 @@
+name: Test
+type: theme
+description: 'Drupal 11 theme built with SDC, Storybook, Tailwind CSS v4 and Atomic Design'
+package: Custom
+core_version_requirement: ^11
+base theme: false
+
+libraries:
+  - test/global
+
+components:
+  namespaces:
+    test: components
+
+regions:
+  header: Header
+  primary_menu: 'Primary menu'
+  hero: Hero
+  breadcrumb: Breadcrumb
+  highlighted: Highlighted
+  help: Help
+  content: Content
+  sidebar_first: 'Sidebar first'
+  sidebar_second: 'Sidebar second'
+  footer_first: 'Footer first'
+  footer_second: 'Footer second'
+  footer_bottom: 'Footer bottom'

@@ -1,0 +1,39 @@
+$schema: 'https://git.drupalcode.org/project/drupal/-/raw/HEAD/core/assets/schemas/v1/metadata.schema.json'
+name: Card
+description: 'A content card molecule composed with the Button atom.'
+props:
+  type: object
+  properties:
+    title:
+      type: string
+      title: Title
+    description:
+      type: string
+      title: Description
+    image:
+      type: object
+      title: Image
+      properties:
+        src:
+          type: string
+          title: Source URL
+        alt:
+          type: string
+          title: Alt text
+    cta:
+      type: object
+      title: Call to action
+      properties:
+        label:
+          type: string
+          title: Label
+        url:
+          type: string
+          title: URL
+        variant:
+          type: string
+          title: Variant
+          enum: [primary, secondary, outline, ghost]
+          default: primary
+  required:
+    - title

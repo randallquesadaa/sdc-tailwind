@@ -1,0 +1,10 @@
+global:
+  version: VERSION
+  css:
+    theme:
+      assets/css/global.css: {}
+  js:
+    assets/js/global.js: {}
+  dependencies:
+    - core/drupal
+    - core/once

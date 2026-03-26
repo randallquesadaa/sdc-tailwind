@@ -1,0 +1,20 @@
+<?php
+
+/**
+ * @file
+ * Theme functions for the Test theme.
+ */
+
+/**
+ * Implements hook_preprocess_html().
+ */
+function test_preprocess_html(&$variables) {
+  // Add theme-specific preprocessing here.
+}
+
+/**
+ * Implements hook_preprocess_page().
+ */
+function test_preprocess_page(&$variables) {
+  // Add page-level preprocessing here.
+}

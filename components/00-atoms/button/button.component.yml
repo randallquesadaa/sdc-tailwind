@@ -1,0 +1,31 @@
+$schema: 'https://git.drupalcode.org/project/drupal/-/raw/HEAD/core/assets/schemas/v1/metadata.schema.json'
+name: Button
+description: 'A reusable button or link element. Renders as <a> when a URL is provided, otherwise as <button>.'
+props:
+  type: object
+  properties:
+    label:
+      type: string
+      title: Label
+      description: 'Text displayed on the button'
+    url:
+      type: string
+      title: URL
+      description: 'Link destination. When set, renders as an anchor tag.'
+    variant:
+      type: string
+      title: Variant
+      description: 'Visual style of the button'
+      enum: [primary, secondary, outline, ghost]
+      default: primary
+    size:
+      type: string
+      title: Size
+      enum: [sm, md, lg]
+      default: md
+    disabled:
+      type: boolean
+      title: Disabled
+      default: false
+  required:
+    - label
